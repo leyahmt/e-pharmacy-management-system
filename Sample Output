@@ -1,0 +1,109 @@
+Python 3.11.1 (tags/v3.11.1:a7a450f, Dec 6 2022, 19:58:39) [MSC v.1934 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+======================= RESTART: F:\FUNCTION CREATION.py =======================
+
+****************** E-PHARMACY MANAGEMENT SYSTEM *******************
+1- To Add Products.
+2- To Delete/Update Product Details.
+3- To Search Product Details (by product name/expiry).
+4- To Check Expiry Date.
+5- EXIT.
+ENTER YOUR CHOICE: 1
+ENTER THE NUMBER OF PRODUCTS TO BE ADDED: 2
+ENTER PRODUCT NAME: MEFTAL
+ENTER PRODUCT TYPE: TABLET
+ENTER STOCK OF PRODUCT: 500
+ENTER COST OF PRODUCT: 25
+ENTER EXPIRY DATE OF PRODUCT (YYYY-MM-DD): 2024-04-04
+ENTER PRODUCT NAME: SOLVIN COUGH
+ENTER PRODUCT TYPE: SYRUP
+ENTER STOCK OF PRODUCT: 200
+ENTER COST OF PRODUCT: 150
+ENTER EXPIRY DATE OF PRODUCT (YYYY-MM-DD): 2023-12-11
+
+****************** E-PHARMACY MANAGEMENT SYSTEM *******************
+1- To Add Products.
+2- To Delete/Update Product Details.
+3- To Search Product Details (by product name/expiry).
+4- To Check Expiry Date.
+5- EXIT.
+ENTER YOUR CHOICE: 2
+1- UPDATE STOCK NO. OF PRODUCT.
+2- UPDATE EXPIRY DATE OF PRODUCT.
+3- DELETE DETAILS OF PRODUCT.
+ENTER CHOICE(1/2/3): 1
+ENTER PRODUCT NAME: MEFTAL
+ENTER NEW STOCK NO.: 350
+STOCK UPDATED SUCCESSFULLY: ('MEFTAL', 350)
+
+****************** E-PHARMACY MANAGEMENT SYSTEM *******************
+1- To Add Products.
+2- To Delete/Update Product Details.
+3- To Search Product Details (by product name/expiry).
+4- To Check Expiry Date.
+5- EXIT.
+ENTER YOUR CHOICE: 2
+1- UPDATE STOCK NO. OF PRODUCT.
+2- UPDATE EXPIRY DATE OF PRODUCT.
+3- DELETE DETAILS OF PRODUCT.
+ENTER CHOICE(1/2/3): 2
+ENTER NAME OF PRODUCT: MEFTAL
+ENTER NEW EXPIRY DATE(YYYY-MM-DD): 2023-10-10
+EXPIRY UPDATED SUCCESSFULLY: ('MEFTAL', datetime.date(2023, 10, 10))
+
+****************** E-PHARMACY MANAGEMENT SYSTEM *******************
+1- To Add Products.
+2- To Delete/Update Product Details.
+3- To Search Product Details (by product name/expiry).
+4- To Check Expiry Date.
+5- EXIT.
+ENTER YOUR CHOICE: 2
+1- UPDATE STOCK NO. OF PRODUCT.
+2- UPDATE EXPIRY DATE OF PRODUCT.
+3- DELETE DETAILS OF PRODUCT.
+ENTER CHOICE(1/2/3): 3
+ENTER NAME OF PRODUCT TO BE DELETED: MEFTAL
+PRODUCT DELETED SUCCESSFULLY !
+
+****************** E-PHARMACY MANAGEMENT SYSTEM *******************
+1- To Add Products.
+2- To Delete/Update Product Details.
+3- To Search Product Details (by product name/expiry).
+4- To Check Expiry Date.
+5- EXIT.
+ENTER YOUR CHOICE: 3
+SEARCH BY PRODUCT NAME (N) OR EXPIRY DATE (X) ?: N
+ENTER NAME OF PRODUCT: PANADOL
+('PANADOL', 'TABLET', 1400, Decimal('100.00'), datetime.date(2025, 1, 1))
+EXPIRY DATE: 2025-01-01
+
+****************** E-PHARMACY MANAGEMENT SYSTEM *******************
+1- To Add Products.
+2- To Delete/Update Product Details.
+3- To Search Product Details (by product name/expiry).
+4- To Check Expiry Date.
+5- EXIT.
+ENTER YOUR CHOICE: 3
+SEARCH BY PRODUCT NAME (N) OR EXPIRY DATE (X) ?: X
+ENTER EXPIRY DATE(YYYY-MM-DD): 2023-12-11
+('SOLVIN COUGH', 'SYRUP', 200, Decimal('150.00'), datetime.date(2023, 12, 11))
+
+****************** E-PHARMACY MANAGEMENT SYSTEM *******************
+1- To Add Products.
+2- To Delete/Update Product Details.
+3- To Search Product Details (by product name/expiry).
+4- To Check Expiry Date.
+5- EXIT.
+ENTER YOUR CHOICE: 4
+ENTER NAME OF PRODUCT TO CHECK EXPIRY: PANADOL
+PRODUCT: PANADOL
+EXPIRY DATE: 2025-01-01
+
+****************** E-PHARMACY MANAGEMENT SYSTEM *******************
+1- To Add Products.
+2- To Delete/Update Product Details.
+3- To Search Product Details (by product name/expiry).
+4- To Check Expiry Date.
+5- EXIT.
+ENTER YOUR CHOICE: 5
+EXITING PROGRAM.
